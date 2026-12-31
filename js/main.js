@@ -1,5 +1,6 @@
-const PHONE = "8801XXXXXXXXX"; // আপনার WhatsApp নম্বর
-const categories = {all:["সব পণ্য","All items"],R:["রান্নাঘর","Kitchen"],M:["মিষ্টি ও বেকারি","Sweets & bakery"],B:["বাজার","Groceries"],P:["পাঠশালা","School"],O:["অফার","Offers"],K:["ঘরের খাবার","Home food"],S:["শিশু","Kids"],H:["ভেষজ","Herbal"],F:["আসবাব","Furniture"]};
+const PHONE = "8801327369746"; // WhatsApp Business নম্বর
+const categories = {all:["সব পণ্য","All items"],R:["রান্নাঘর","Kitchen"],M:["মিষ্টি ও বেকারি","Sweets & bakery"],B:["বাজার","Groceries"],P:["পাঠশালা","School"],O:["অফার","Offers"]};
+// Later: K:["ঘরের খাবার","Home food"],S:["শিশু","Kids"],H:["ভেষজ","Herbal"],F:["আসবাব","Furniture"]
 // image: "images/products/R01.jpg"
 const products = [
   {code:"R01",name:"হলুদ গুঁড়া",en:"Turmeric powder",sizeEn:"200 g",size:"২০০ গ্রাম",price:"",image:""},
