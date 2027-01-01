@@ -4,12 +4,13 @@ const categories = {all:["সব পণ্য","All items"],R:["রান্ন�
 // Later: K:["ঘরের খাবার","Home food"],S:["শিশু","Kids"],H:["ভেষজ","Herbal"],F:["আসবাব","Furniture"]
 // image: "images/products/R01.jpg"
 const products = [
-  {code:"R01",name:"হলুদ গুঁড়া",en:"Turmeric powder",sizeEn:"200 g",size:"২০০ গ্রাম",price:"",image:""},
-  {code:"R02",name:"আমের আচার",en:"Mango pickle",sizeEn:"400 g",size:"৪০০ গ্রাম",price:"",image:""},
-  {code:"M01",name:"নারকেল পিঠা",en:"Coconut pitha",sizeEn:"6 pieces",size:"৬টি",price:"",image:""},
-  {code:"B01",name:"ফ্যামিলি কম্বো",en:"Family combo",sizeEn:"Rice, dal, oil",size:"চাল, ডাল, তেল",price:"",image:""},
-  {code:"P01",name:"খাতার সেট",en:"Notebook set",sizeEn:"6 pieces",size:"৬টি",price:"",image:""},
-  {code:"O01",name:"রমজান প্যাক",en:"Ramadan pack",sizeEn:"Iftar items",size:"ইফতার সামগ্রী",price:"",image:""}
+  {code:"R01-200G",name:"হলুদ গুঁড়া",en:"Turmeric powder",sizeEn:"200 g",size:"২০০ গ্রাম",price:"",image:"images/products/bg-r01-200g-main-v1.jpg"},
+  {code:"R01-500G",name:"হলুদ গুঁড়া",en:"Turmeric powder",sizeEn:"500 g",size:"৫০০ গ্রাম",price:"",image:"images/products/bg-r01-500g-main-v1.jpg"},
+  {code:"R02",name:"আমের আচার",en:"Mango pickle",sizeEn:"400 g",size:"৪০০ গ্রাম",price:"",image:"images/products/bg-r02-400g-main-v1.jpg"},
+  {code:"M01",name:"নারকেল পিঠা",en:"Coconut pitha",sizeEn:"6 pieces",size:"৬টি",price:"",image:"images/products/bg-m01-6pc-main-v1.jpg"},
+  {code:"B01",name:"ফ্যামিলি কম্বো",en:"Family combo",sizeEn:"Rice, dal, oil",size:"চাল, ডাল, তেল",price:"",image:"images/products/bg-b01-std-main-v1.jpg"},
+  {code:"P01",name:"খাতার সেট",en:"Notebook set",sizeEn:"6 pieces",size:"৬টি",price:"",image:"images/products/bg-p01-6pc-main-v1.jpg"},
+  {code:"O01",name:"রমজান প্যাক",en:"Ramadan pack",sizeEn:"Iftar items",size:"ইফতার সামগ্রী",price:"",image:"images/products/bg-o01-std-main-v1.jpg"}
 ];
 const $ = id => document.getElementById(id);
 const wa = text => `https://wa.me/${PHONE}?text=${encodeURIComponent(text + "\n" + t("আমি শর্তাবলি ও গোপনীয়তা নীতি পড়েছি এবং অর্ডারের জন্য আমার তথ্য ব্যবহারে সম্মত।", "I have read the terms and privacy policy and agree to my data being used for this order.") + "\n" + new URL("policies.html", location.href).href)}`;
