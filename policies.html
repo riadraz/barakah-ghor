@@ -245,6 +245,7 @@
 </article>
 </main>
 <footer><p><a href="index.html" id="back">বরকত ঘরে ফিরে যান</a></p></footer>
+<a id="chat" class="chat" target="_blank" rel="noopener" href="https://wa.me/8801327369746"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 5h16v11H11l-5 4v-4H4z"/><path d="M8 9h8M8 12.500h5"/></svg><span id="chatText">হোয়াটসঅ্যাপে প্রশ্ন</span></a>
 <script>
 const DRAFT = true; // চালু করার দিন false করুন | set to false on launch day
 const el = id => document.getElementById(id);
@@ -256,6 +257,8 @@ function show(){
   el("bn").hidden = en; el("en").hidden = !en;
   el("lang").textContent = en ? "বাংলা" : "English"; el("lang").lang = en ? "bn" : "en";
   el("brand").textContent = en ? "Barakah Ghor" : "বরকত ঘর";
+  el("chatText").textContent = en ? "Ask on WhatsApp" : "হোয়াটসঅ্যাপে প্রশ্ন";
+  el("chat").href = "https://wa.me/8801327369746?text=" + encodeURIComponent(en ? "Hello, I have a question about Barakah Ghor." : "আসসালামু আলাইকুম। বরকত ঘর সম্পর্কে একটি প্রশ্ন আছে।");
   el("back").textContent = en ? "Back to Barakah Ghor" : "বরকত ঘরে ফিরে যান";
   if (DRAFT) el("draft").textContent = en ? "Draft policies. They will apply from our opening day. We are not taking orders or payments yet." : "এগুলো খসড়া নীতিমালা। চালু হওয়ার দিন থেকে কার্যকর হবে। এখন কোনো অর্ডার বা পেমেন্ট নেওয়া হচ্ছে না।";
 }

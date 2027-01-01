@@ -8,6 +8,9 @@ h1,h2,h3,.brand{font-family:'Noto Serif Bengali',serif;color:var(--head);line-he
 .brand{display:inline-flex;align-items:center;gap:10px;font-size:1.35rem;text-decoration:none}
 .brand::before{content:"";flex:none;width:40px;height:40px;background:url(../images/logo/logo.svg) center/contain no-repeat}
 .btn{display:inline-block;background:var(--clay);color:var(--on);padding:10px 18px;border-radius:8px;text-decoration:none;font-weight:600;text-align:center}
+.ask{background:transparent;color:var(--head);border:1px solid var(--head)}
+.chat{position:fixed;right:16px;bottom:16px;z-index:3;display:flex;align-items:center;gap:8px;background:var(--leaf);color:var(--on);border:2px solid var(--gold);border-radius:999px;padding:11px 18px;text-decoration:none;font-weight:600;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+body{padding-bottom:76px}
 .small{padding:6px 14px}
 .hero,.catalogue,.cats,footer{max-width:1040px;margin:auto;padding:24px 16px}
 .hero h1{font-size:clamp(1.8rem,7vw,3rem)}

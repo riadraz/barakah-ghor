@@ -31,6 +31,8 @@ const products = [
 ];
 const $ = id => document.getElementById(id);
 const wa = text => `https://wa.me/${PHONE}?text=${encodeURIComponent(text + "\n" + t("আমি শর্তাবলি ও গোপনীয়তা নীতি পড়েছি এবং অর্ডারের জন্য আমার তথ্য ব্যবহারে সম্মত।", "I have read the terms and privacy policy and agree to my data being used for this order.") + "\n" + new URL("policies.html", location.href).href)}`;
+// প্রশ্নের জন্য, অর্ডার নয় | questions only, works in demo mode too
+const ask = text => `https://wa.me/${PHONE}?text=${encodeURIComponent(text)}`;
 let lang = "bn";
 try { if (localStorage.getItem("lang") === "en") lang = "en"; } catch {}
 const t = (bn, en) => lang === "en" ? en : bn;
@@ -44,7 +46,7 @@ function render(){
   $("grid").innerHTML = list.map(p => { const name = t(p.name,p.en); return `<article class="card">
     <div class="pic">${p.image ? `<img src="${p.image}" alt="${name}" loading="lazy">` : p.code}</div>
     <div class="body"><h3>${name}</h3><p>${t(p.size,p.sizeEn)}<br>${DEMO ? t("নমুনা পণ্য","Sample item") : p.price ? "৳"+p.price : t("দাম জানতে মেসেজ দিন","Message us for the price")}</p>
-    ${DEMO ? `<p><strong>${t("শীঘ্রই আসছে","Coming soon")}</strong></p>` : `<a class="btn" href="${wa(t(`আমি ${p.code} ${name} অর্ডার করতে চাই`,`I want to order ${p.code} ${name}`))}">${t("হোয়াটসঅ্যাপে অর্ডার","Order on WhatsApp")}</a>`}</div></article>`; }).join("");
+    ${DEMO ? `<p><strong>${t("শীঘ্রই আসছে","Coming soon")}</strong></p><a class="btn ask" target="_blank" rel="noopener" aria-label="${name} ${t(p.size,p.sizeEn)}: ${t("হোয়াটসঅ্যাপে জিজ্ঞেস করুন","Ask on WhatsApp")}" href="${ask(t(`আসসালামু আলাইকুম। ${name} ${p.size} (${p.code}) সম্পর্কে জানতে চাই।`,`Hello, I have a question about ${name} ${p.sizeEn} (${p.code}).`))}">${t("হোয়াটসঅ্যাপে জিজ্ঞেস করুন","Ask on WhatsApp")}</a>` : `<a class="btn" href="${wa(t(`আমি ${p.code} ${name} অর্ডার করতে চাই`,`I want to order ${p.code} ${name}`))}">${t("হোয়াটসঅ্যাপে অর্ডার","Order on WhatsApp")}</a>`}</div></article>`; }).join("");
   document.querySelectorAll(".cat").forEach(b => b.setAttribute("aria-pressed", b.dataset.key===current));
 }
 function applyLang(){
@@ -57,6 +59,7 @@ function applyLang(){
   $("cats").setAttribute("aria-label", t("ক্যাটাগরি","Categories"));
   $("cats").innerHTML = Object.entries(categories).map(([k,v]) => `<button class="cat" data-key="${k}">${t(...v)}</button>`).join("");
   if (!DEMO) document.querySelector("[data-order]").href = wa(t("আমি অর্ডার করতে চাই","I want to order"));
+  $("chat").href = ask(t("আসসালামু আলাইকুম। বরকত ঘর সম্পর্কে একটি প্রশ্ন আছে।","Hello, I have a question about Barakah Ghor."));
   render();
 }
 $("cats").onclick = e => { const k = e.target.dataset.key; if(k){ current=k; history.replaceState(null,"","#"+k); render(); } };
