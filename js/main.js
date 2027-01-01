@@ -1,7 +1,7 @@
 const DEMO = true; // চালু করার দিন false করুন | set to false on launch day
 const PHONE = "8801327369746"; // WhatsApp Business নম্বর
-const categories = {all:["সব পণ্য","All items"],R:["রান্নাঘর","Kitchen"],M:["মিষ্টি ও বেকারি","Sweets & bakery"],B:["বাজার","Groceries"],P:["পাঠশালা","School"],O:["অফার","Offers"]};
-// Later: K:["ঘরের খাবার","Home food"],S:["শিশু","Kids"],H:["ভেষজ","Herbal"],F:["আসবাব","Furniture"]
+const categories = {all:["সব পণ্য","All items"],R:["রান্নাঘর","Kitchen"],M:["মিষ্টি ও বেকারি","Sweets & bakery"],B:["বাজার","Groceries"],P:["পাঠশালা","School"],C:["পরিচ্ছন্নতা","Cleaning"],T:["ব্যক্তিগত যত্ন","Personal care"],N:["নামাজ ও ঘর","Prayer & home"],H:["ভেষজ","Herbal"],O:["অফার","Offers"]};
+// Later: K:["ঘরের খাবার","Home food"],S:["শিশু","Kids"],F:["আসবাব","Furniture"]
 // image: "images/products/R01.jpg"
 const products = [
   {code:"R01-200G",name:"হলুদ গুঁড়া",en:"Turmeric powder",sizeEn:"200 g",size:"২০০ গ্রাম",price:"",image:"images/products/bg-r01-200g-main-v1.jpg"},
@@ -10,6 +10,14 @@ const products = [
   {code:"M01",name:"নারকেল পিঠা",en:"Coconut pitha",sizeEn:"6 pieces",size:"৬টি",price:"",image:"images/products/bg-m01-6pc-main-v1.jpg"},
   {code:"B01",name:"ফ্যামিলি কম্বো",en:"Family combo",sizeEn:"Rice, dal, oil",size:"চাল, ডাল, তেল",price:"",image:"images/products/bg-b01-std-main-v1.jpg"},
   {code:"P01",name:"খাতার সেট",en:"Notebook set",sizeEn:"6 pieces",size:"৬টি",price:"",image:"images/products/bg-p01-6pc-main-v1.jpg"},
+  {code:"C01",name:"ডিশ ওয়াশ লিকুইড",en:"Dishwashing liquid",sizeEn:"500 ml",size:"৫০০ মিলি",price:"",image:"images/products/bg-c01-500ml-main-v1.jpg"},
+  {code:"C02",name:"ডিটারজেন্ট পাউডার",en:"Detergent powder",sizeEn:"500 g",size:"৫০০ গ্রাম",price:"",image:"images/products/bg-c02-500g-main-v1.jpg"},
+  {code:"T01",name:"নারকেল তেল",en:"Coconut oil",sizeEn:"200 ml",size:"২০০ মিলি",price:"",image:"images/products/bg-t01-200ml-main-v1.jpg"},
+  {code:"T02",name:"গোসলের সাবান",en:"Bath soap",sizeEn:"3 pieces",size:"৩টি",price:"",image:"images/products/bg-t02-3pc-main-v1.jpg"},
+  {code:"N01",name:"জায়নামাজ",en:"Prayer mat",sizeEn:"1 piece",size:"১টি",price:"",image:"images/products/bg-n01-1pc-main-v1.jpg"},
+  {code:"N02",name:"তসবিহ",en:"Prayer beads",sizeEn:"1 piece",size:"১টি",price:"",image:"images/products/bg-n02-1pc-main-v1.jpg"},
+  {code:"H01",name:"মধু",en:"Honey",sizeEn:"250 g",size:"২৫০ গ্রাম",price:"",image:"images/products/bg-h01-250g-main-v1.jpg"},
+  {code:"H02",name:"কালোজিরা",en:"Black seed",sizeEn:"100 g",size:"১০০ গ্রাম",price:"",image:"images/products/bg-h02-100g-main-v1.jpg"},
   {code:"O01",name:"রমজান প্যাক",en:"Ramadan pack",sizeEn:"Iftar items",size:"ইফতার সামগ্রী",price:"",image:"images/products/bg-o01-std-main-v1.jpg"}
 ];
 const $ = id => document.getElementById(id);
