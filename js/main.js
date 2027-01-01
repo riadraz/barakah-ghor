@@ -1,7 +1,6 @@
 const DEMO = true; // চালু করার দিন false করুন | set to false on launch day
 const PHONE = "8801327369746"; // WhatsApp Business নম্বর
-const categories = {all:["সব পণ্য","All items"],R:["রান্নাঘর","Kitchen"],M:["মিষ্টি ও বেকারি","Sweets & bakery"],B:["বাজার","Groceries"],P:["পাঠশালা","School"],C:["পরিচ্ছন্নতা","Cleaning"],T:["ব্যক্তিগত যত্ন","Personal care"],N:["নামাজ ও ঘর","Prayer & home"],H:["ভেষজ","Herbal"],O:["অফার","Offers"]};
-// Later: K:["ঘরের খাবার","Home food"],S:["শিশু","Kids"],F:["আসবাব","Furniture"]
+const categories = {all:["সব পণ্য","All items"],R:["রান্নাঘর","Kitchen"],M:["মিষ্টি ও বেকারি","Sweets & bakery"],B:["বাজার","Groceries"],P:["পাঠশালা","School"],C:["পরিচ্ছন্নতা","Cleaning"],T:["ব্যক্তিগত যত্ন","Personal care"],N:["নামাজ ও ঘর","Prayer & home"],H:["ভেষজ","Herbal"],S:["শিশু","Kids"],G:["গৃহস্থালি","Household"],D:["পোশাক","Clothing"],K:["ঘরের খাবার","Home food"],F:["আসবাব","Furniture"],O:["অফার","Offers"]};
 // image: "images/products/R01.jpg"
 const products = [
   {code:"R01-200G",name:"হলুদ গুঁড়া",en:"Turmeric powder",sizeEn:"200 g",size:"২০০ গ্রাম",price:"",image:"images/products/bg-r01-200g-main-v1.jpg"},
@@ -18,6 +17,16 @@ const products = [
   {code:"N02",name:"তসবিহ",en:"Prayer beads",sizeEn:"1 piece",size:"১টি",price:"",image:"images/products/bg-n02-1pc-main-v1.jpg"},
   {code:"H01",name:"মধু",en:"Honey",sizeEn:"250 g",size:"২৫০ গ্রাম",price:"",image:"images/products/bg-h01-250g-main-v1.jpg"},
   {code:"H02",name:"কালোজিরা",en:"Black seed",sizeEn:"100 g",size:"১০০ গ্রাম",price:"",image:"images/products/bg-h02-100g-main-v1.jpg"},
+  {code:"S01",name:"বেবি ডায়াপার",en:"Baby diapers",sizeEn:"20 pieces",size:"২০টি",price:"",image:"images/products/bg-s01-20pc-main-v1.jpg"},
+  {code:"S02",name:"বেবি ওয়াইপস",en:"Baby wipes",sizeEn:"80 sheets",size:"৮০টি",price:"",image:"images/products/bg-s02-80pc-main-v1.jpg"},
+  {code:"G01",name:"বয়াম সেট",en:"Storage jar set",sizeEn:"3 pieces",size:"৩টি",price:"",image:"images/products/bg-g01-3pc-main-v1.jpg"},
+  {code:"G02",name:"এলইডি বাতি",en:"LED bulb",sizeEn:"1 piece",size:"১টি",price:"",image:"images/products/bg-g02-1pc-main-v1.jpg"},
+  {code:"D01",name:"গামছা",en:"Gamcha (cotton towel)",sizeEn:"3 pieces",size:"৩টি",price:"",image:"images/products/bg-d01-3pc-main-v1.jpg"},
+  {code:"D02",name:"লুঙ্গি",en:"Lungi",sizeEn:"1 piece",size:"১টি",price:"",image:"images/products/bg-d02-1pc-main-v1.jpg"},
+  {code:"K01",name:"খিচুড়ি",en:"Khichuri",sizeEn:"1 serving",size:"১ জনের",price:"",image:"images/products/bg-k01-1pl-main-v1.jpg"},
+  {code:"K02",name:"পরোটা",en:"Paratha",sizeEn:"10 pieces",size:"১০টি",price:"",image:"images/products/bg-k02-10pc-main-v1.jpg"},
+  {code:"F01",name:"ভাঁজ করা টেবিল",en:"Folding table",sizeEn:"1 piece",size:"১টি",price:"",image:"images/products/bg-f01-1pc-main-v1.jpg"},
+  {code:"F02",name:"জুতার তাক",en:"Shoe rack",sizeEn:"1 piece",size:"১টি",price:"",image:"images/products/bg-f02-1pc-main-v1.jpg"},
   {code:"O01",name:"রমজান প্যাক",en:"Ramadan pack",sizeEn:"Iftar items",size:"ইফতার সামগ্রী",price:"",image:"images/products/bg-o01-std-main-v1.jpg"}
 ];
 const $ = id => document.getElementById(id);
