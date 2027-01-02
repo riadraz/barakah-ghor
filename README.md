@@ -4,6 +4,7 @@ Site: https://barakahghor.moses20608.click
 
 ## Folders
 - index.html, css/, js/ : website
+- packaging.html : packing and hygiene rules; set DRAFT = false on launch day
 - images/ : brand, categories, products, packaging
 - catalog/ : Meta product feed (Bengali) and English language feed
 - backend/ : reserved; GitHub Pages runs no server code

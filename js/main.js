@@ -69,6 +69,8 @@ if (DEMO) {
   document.querySelector("[data-order]").style.display = "none";
   const set = (id, bn, en) => { $(id).textContent = bn; $(id).dataset.en = en; };
   set("delivery", "পশ্চিম শেওড়াপাড়ায় হোম ডেলিভারি শীঘ্রই আসছে।", "Home delivery in West Shewrapara is coming soon.");
+  set("packnote", "চালু হওয়ার দিন থেকে আমরা এই নিয়মে প্যাক করব।", "We will pack this way from our opening day.");
+  $("packnote").hidden = false;
   set("empty", "কিছু পাওয়া যায়নি।", "Nothing found.");
   document.head.insertAdjacentHTML("beforeend", '<meta name="robots" content="noindex">');
 } else $("demo").remove();
